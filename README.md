@@ -1,7 +1,6 @@
 # Ski-Occasion-Suisse-IA
 **Chatbot spécialisé dans les skis d'occasion en Suisse** (conseils, longueur, prix, sites d'achat)
  Chatbot IA Conseiller
-# Version Groq (gratuit et très rapide)
 # Fonctionnalités : conseiller, recherche, calculateur de longueur, estimation de prix
 
 import os
